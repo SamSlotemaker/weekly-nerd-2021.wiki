@@ -5,4 +5,6 @@ https://sam-slotemaker.medium.com/am-i-good-enough-4b057749e1ab
 
 ## Artikel 2
 
+https://sam-slotemaker.medium.com/never-trust-user-input-e71aba88150
+
 ## Artikel 3

@@ -1,4 +1,6 @@
-# Vraag
+## Aantekeningen
+
+## Vraag
 Welke skills denk jij dat een goede frontender moet hebben en wat voor frontender ben jij eigenlijk? 
 
 ## Mijn standpunt

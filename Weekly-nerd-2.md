@@ -1,8 +1,30 @@
 ## Aantekeningen
 
 ### Build in Amsterdam
+Gebruiken next.js, contentful en vercel als tech stack.
+
+Challenges: 
+6 weken om een website te bouwen
+60 fps animaties
+
+Key principles:
+1. Gebruik transform of opacity
+2. Vermijd layout shifts
+3. Gebruik een request animation frame
+4. stop alles buiten zichtveld
 
 ### Triple
+Talk van Shyanta en Chanel. Verhaal over hun klanten en hun werkwijze, onderwerpen die aanbod kwamen waren bijvoorbeeld de app van Ajax, maar ook het bouwen van het merk Max Verstappen. 
+
+Triple werkt bijvoorbeeld met VScode extentions om het coderen makkelijker te maken. Ook hebben ze boilerplates, waarin de standaarden van hun project opgezet zijn. Die kunnen gebruikt worden voor nieuwe projecten.
+
+Naast websites maakt Triple ook recievers voor de chrome cast. 
+
+Hoe los je een probleem op?
+
+1. Read the manual.
+2. Aan uit zetten
+3. Dev tools
 
 ## Vraag
 Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangspunt voor een digital designer is er voor zorgen dat een website door iedereen te gebruiken is. Toch zijn veel ontwikkelbedrijven zelf niet 'inclusive'. Ook de tech-industrie bestaat voor een groot deel uit dezelfde type personen en testen vervolgens hun websites bij weer dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg. Herken je dit als probleem? Moet dit veranderen? In wat voor team zie jij jezelf graag werken? 
